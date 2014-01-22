@@ -10,7 +10,7 @@ To avoid violations miss, the manual assignment of violations was tried for some
    * Get a fast notice of the created violations without having to browse the violations on the Sonar web interface.
 
 ## How it works
-![Create Reviews Flow](https://github.com/tomslabs/sonar-review-creator/blob/master/wikiImages/createReviewsFlow.png)
+![Create Reviews Flow](https://raw2.github.com/tomslabs/sonar-review-creator/blob/master/wikiImages/createReviewsFlow.png)
 
 ## Example on How to use sonar-review-creator
 
