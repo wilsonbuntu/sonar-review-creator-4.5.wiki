@@ -10,7 +10,7 @@ To avoid violations miss, the manual assignment of violations was tried for some
    * Get a fast notice of the created violations without having to browse the violations on the Sonar web interface.
 
 ## How it works
-schema to come.
+![Create Reviews Flow](https://github.com/tomslabs/sonar-review-creator/blob/master/wikiImages/createReviewsFlow.png)
 
 ## Example on How to use sonar-review-creator
 
@@ -48,11 +48,11 @@ Lets call it bomSonarReviewCreator.git for the next steps.
 ### Jenkins : Declare and configure your project
    * Project job conf to trigger BomSonarReviewCreator :
       * PROJECT var value must exactly match the name of the bomSonarReviewCreator ini file <br />
-     [[%ATTACHURLPATH%/TriggerToBomSonarReviewCreator.png][<img src="%ATTACHURLPATH%/TriggerToBomSonarReviewCreator.png" alt="TriggerToBomSonarReviewCreator.png" width='300' height='130' />]]
+        ![Jenkins job conf for the jobs who triggers BomSonarReviewCreator](https://github.com/tomslabs/sonar-review-creator/blob/master/wikiImages/TriggerToBomSonarReviewCreator.png)
 
    * Update job BomSonarReviewCreator to add project :
       PROJECT var value must exactly match the name of the bomSonarReviewCreator ini file <br />
-     [[%ATTACHURLPATH%/AddProjectToBomSonarReviewCreator.png][<img src="%ATTACHURLPATH%/AddProjectToBomSonarReviewCreator.png" alt="AddProjectToBomSonarReviewCreator.png" width='300' height='100' />]]
+      ![Jenkins job conf for BomSonarReviewCreator](https://github.com/tomslabs/sonar-review-creator/blob/master/wikiImages/AddProjectToBomSonarReviewCreator.png)
 
    * Sonar myProfile : enable reviews notifications : <br />
-     [[%ATTACHURLPATH%/myProfileEnableReviewsNotifications.png][<img src="%ATTACHURLPATH%/myProfileEnableReviewsNotifications.png" alt="myProfileEnableReviewsNotifications.png" width='100' height='100' />]]
+      ![Sonar : myProfile, enable reviews notifications](https://github.com/tomslabs/sonar-review-creator/blob/master/wikiImages/myProfileEnableReviewsNotifications.png)
