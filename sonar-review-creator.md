@@ -1,4 +1,4 @@
- Home made tool, based on [SonarQube Web Services *3.5.1*](http://docs.codehaus.org/display/SONAR/Web+Services) that browse Sonar violations of a project for a period of time and create an assigned Review for each violation. 
+ Home made tool, based on [SonarQube Web Services *3.5.1*](http://docs.codehaus.org/display/SONAR/Web+Services) that browse Sonar violations of a project for a period of time and create an assigned Review for each violation.  
 It works with *Git* and *Svn* projects whatever the language as soon as the Sonar analysis can run (so far, tested with *Php*, *Java*, and *Python*)
 
 ## Context
