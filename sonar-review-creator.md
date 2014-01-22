@@ -49,11 +49,11 @@ Lets call it bomSonarReviewCreator.git for the next steps.
 ### Jenkins : Declare and configure your project
    * Project job conf to trigger BomSonarReviewCreator :
       * PROJECT var value must exactly match the name of the bomSonarReviewCreator ini file <br />
-        ![Jenkins job conf for the jobs who triggers BomSonarReviewCreator](https://github.com/tomslabs/sonar-review-creator/blob/master/wikiImages/TriggerToBomSonarReviewCreator.png)
+        ![Jenkins job conf for the jobs who triggers BomSonarReviewCreator](https://raw2.github.com/tomslabs/sonar-review-creator/master/wikiImages/TriggerToBomSonarReviewCreator.png)
 
    * Update job BomSonarReviewCreator to add project :
       PROJECT var value must exactly match the name of the bomSonarReviewCreator ini file <br />
-      ![Jenkins job conf for BomSonarReviewCreator](https://github.com/tomslabs/sonar-review-creator/blob/master/wikiImages/AddProjectToBomSonarReviewCreator.png)
+      ![Jenkins job conf for BomSonarReviewCreator](https://raw2.github.com/tomslabs/sonar-review-creator/master/wikiImages/AddProjectToBomSonarReviewCreator.png)
 
    * Sonar myProfile : enable reviews notifications : <br />
-      ![Sonar : myProfile, enable reviews notifications](https://github.com/tomslabs/sonar-review-creator/blob/master/wikiImages/myProfileEnableReviewsNotifications.png)
+      ![Sonar : myProfile, enable reviews notifications](https://raw2.github.com/tomslabs/sonar-review-creator/master/wikiImages/myProfileEnableReviewsNotifications.png)
