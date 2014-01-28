@@ -57,3 +57,21 @@ Lets call it bomSonarReviewCreator.git for the next steps.
 
    * Sonar myProfile : enable reviews notifications : <br />
       ![Sonar : myProfile, enable reviews notifications](https://raw2.github.com/tomslabs/sonar-review-creator/master/wikiImages/myProfileEnableReviewsNotifications.png)
+
+## Reviews (or how we chose to deal with Reviews in my company)
+### How to fix them
+* Just fix it, commit and push. As soon as the above flow runs again, the review will automatically get closed.  
+
+### Special cases 
+* **That review is not for me**
+      * for example when you created a function and someone else adds code that brings the method complexity above the threshold.
+      * Re-assign the review *manually* to the right person
+* **That review cannot be solved**
+      * for example when you're asked to replace a print call by the use of a logger. You don't want to do it because in your case, it is a tool that needs that print call.
+      * Click on the _False-positive_ button on the review page
+* **I don't understand the review**
+      * Click on the Rule link to get an explanation. If it's not enough talk with other developers.
+* **I disagree with the review**
+      * Discuss it with other developers of other teams and take a decision as to keep the Rule or not.
+      * Do not remove a Rule without discussing it !! Other teams metrics would change and trends would change without explanation.
+  
